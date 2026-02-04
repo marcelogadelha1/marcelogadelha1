@@ -1,5 +1,6 @@
 # 💫 About Me:
-Estudante de Full Stack pela IwTraining <br>
+Olá, sou Marcelo Gadelha! :wave:
+Estudante de Análise e Desenvolbimento de Sistemas 
 
 
 ## 🌐 Socials:
