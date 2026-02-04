@@ -1,6 +1,6 @@
 # 💫 About Me:
 Olá, sou Marcelo Gadelha! :wave:
-Estudante de Análise e Desenvolbimento de Sistemas 
+Estudante de Análise e Desenvolvimento de Sistemas! :computer:
 
 
 ## 🌐 Socials:
